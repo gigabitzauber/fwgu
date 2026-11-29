@@ -43,7 +43,7 @@
     "eslint": "10.13.0",
     "eslint-config-prettier": "10.1.8",
     "prettier": "3.9.10",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   },
   "overrides": {},
   "override-comments": {}
