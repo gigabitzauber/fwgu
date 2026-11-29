@@ -12,7 +12,7 @@ Windows with [winget](https://en.wikipedia.org/wiki/Windows_Package_Manager) ins
 
 ## Install
 
-```
+```cmd
 npm install -g forked-win-get-updates
 ```
 
@@ -20,13 +20,13 @@ npm install -g forked-win-get-updates
 
 ### Global
 
-```
+```cmd
 fwgu
 ```
 
 ### Local development
 
-```
+```cmd
 node src\cli.js
 ```
 
@@ -42,7 +42,7 @@ By default, fwgu loads package IDs to ignore from `~/.fwguignore` (in your home 
 
 You can specify a custom ignore file using the `--ignore-file` option:
 
-```
+```cmd
 fwgu --ignore-file C:\path\to\myignore.txt
 ```
 
@@ -52,7 +52,7 @@ The ignore file should contain one package ID per line. Package IDs are matched 
 
 Example `.fwguignore`:
 
-```
+```cmd
 # Packages I want to update manually
 Microsoft.VisualStudioCode
 Node.js
@@ -69,12 +69,12 @@ Microsoft.WindowsTerminal
 
 - Run once:
 
-```
+```cmd
 npm install -g npm-check-updates
 ```
 
 - Run every time:
 
-```
+```cmd
 ncu -c 3 --peer -ui
 ```
